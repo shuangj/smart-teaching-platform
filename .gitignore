@@ -1,0 +1,41 @@
+# 前端依赖
+node_modules
+dist
+dist-ssr
+*.local
+
+# 后端依赖
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.venv
+env
+venv
+*.egg-info
+
+# 数据库文件
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE 配置
+.vscode
+.idea
+*.swp
+*.swo
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 日志
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 环境变量
+.env
+.env.local
+.env.*.local
